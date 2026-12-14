@@ -6,6 +6,12 @@ class DirectxShaderCompiler < Formula
       revision: "b6a4228f970e6900a4caaf54e8ba95bf0d22f939"
   license "LLVM"
 
+  bottle do
+    root_url "https://github.com/SharkyRawr/homebrew-dxc/releases/download/v1.10.2611"
+    rebuild 1
+    sha256 cellar: :any, arm64_tahoe: "195d2ede5502418512722a4c435a897e5914ab1b3af41f3f15a827e009cfe4c4"
+  end
+
   depends_on "cmake" => :build
   depends_on "ninja" => :build
   depends_on "python@3.12" => :build
