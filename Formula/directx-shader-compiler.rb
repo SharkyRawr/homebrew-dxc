@@ -2,14 +2,9 @@ class DirectxShaderCompiler < Formula
   desc "DirectX Shader Compiler based on LLVM/Clang"
   homepage "https://github.com/microsoft/DirectXShaderCompiler"
   url "https://github.com/microsoft/DirectXShaderCompiler.git",
-      tag:      "v1.9.2609",
-      revision: "01b62ad47db7dee3dd33f90e7339cf9e860b3f93"
+      tag:      "v1.10.2611",
+      revision: "b6a4228f970e6900a4caaf54e8ba95bf0d22f939"
   license "LLVM"
-
-  bottle do
-    root_url "https://github.com/SharkyRawr/homebrew-dxc/releases/download/v1.9.2609"
-    sha256 cellar: :any, arm64_tahoe: "db0eac0d9f065a63c11a312bb6c46f05571dd1a56a78b27ebac43892f7ef3638"
-  end
 
   depends_on "cmake" => :build
   depends_on "ninja" => :build
